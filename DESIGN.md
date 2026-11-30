@@ -115,7 +115,7 @@ HTML + Tailwind v4 CLI. Output `public/`. Nol JS, nol framework.
 npx @tailwindcss/cli -i src/in.css -o public/style.css --minify
 ```
 
-Cloudflare Pages: build command di atas, output `public`, `NODE_VERSION=22`. `public/_headers` untuk cache aset: `/*.css`, `/*.woff2` → `max-age=31536000, immutable` (pakai hash nama file).
+Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.node-version` = `24` (Pages build image: default 22.23.4, `NODE_VERSION` "Any version"). `public/_headers`: `/fonts/*` immutable, `/style.css` `max-age=3600`.
 
 **Domain `mhmdrojil.com`.** Zona sudah di Cloudflare → Pages → Custom domains → `mhmdrojil.com` + `www` (redirect 301 dari `www` ke apex). Nameserver pakai Cloudflare, DNSSEC aktifkan setelah propagasi.
 

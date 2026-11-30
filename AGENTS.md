@@ -24,7 +24,7 @@ Cloudflare Pages, connect repo GitHub `mhmdrojil/portfolio`:
 
 - Build command: `npm run build`
 - Output directory: `public`
-- Env: `NODE_VERSION=22`
+- Node: dipin lewat `.node-version` (`24`) di root repo. Tidak perlu `NODE_VERSION` di dashboard.
 
 `public/style.css` di-*gitignore* — selalu dibangun oleh Pages. Jangan commit hasil build.
 
