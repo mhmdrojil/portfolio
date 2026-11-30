@@ -410,6 +410,9 @@ h2 {
   margin-top: 0;
   max-width: 19rem;
 }
+.shot--wide {
+  max-width: 100%;
+}
 @media (min-width: 900px) {
   .case {
     grid-template-columns: minmax(0, 1fr) 19rem;
