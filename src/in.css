@@ -236,6 +236,10 @@ h1 em {
 .btn:hover {
   background: var(--color-accent);
 }
+.btn:active,
+.copy:active {
+  transform: translateY(1px);
+}
 .ghost {
   font-size: 0.9375rem;
   text-decoration: underline;
@@ -354,14 +358,6 @@ h2 {
   font-weight: 600;
   max-width: 28ch;
 }
-.prose {
-  margin-top: 1.25rem;
-  max-width: 58ch;
-  color: var(--color-ink-2);
-}
-.prose + .prose {
-  margin-top: 0.85rem;
-}
 .diagram {
   margin-top: 2rem;
   max-width: 46rem;
@@ -378,7 +374,6 @@ h2 {
 }
 @media (max-width: 640px) {
   .diagram {
-    font-size: 0.625rem;
     padding: 1rem;
   }
 }
@@ -417,6 +412,12 @@ h2 {
 .row p {
   color: var(--color-ink-2);
   font-size: 0.9375rem;
+}
+.row .stack {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--color-ink-3);
 }
 .row p a {
   font-family: var(--font-mono);
@@ -521,7 +522,24 @@ h2 {
 footer {
   background: var(--color-ink);
   color: #a39a90;
-  padding-block: 1.5rem 2rem;
+  padding-block: 1.75rem 2rem;
+}
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid #4a423c;
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+}
+.social a {
+  color: var(--color-paper);
+  text-decoration: none;
+}
+.social a:hover {
+  text-decoration: underline;
 }
 .foot {
   display: flex;
@@ -530,12 +548,6 @@ footer {
   gap: 0.5rem 1.5rem;
   font-family: var(--font-mono);
   font-size: 0.6875rem;
-}
-.foot a {
-  text-decoration: none;
-}
-.foot a:hover {
-  color: var(--color-paper);
 }
 
 @media (prefers-reduced-motion: reduce) {

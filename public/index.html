@@ -22,6 +22,9 @@
 <link rel="preload" href="/fonts/it-latin-400-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/pm-latin-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"mhmdrojil","url":"https://mhmdrojil.com/","email":"mailto:dev@mhmdrojil.com","jobTitle":"Full-stack systems developer","sameAs":["https://github.com/mhmdrojil","https://www.linkedin.com/in/mhmdrojil","https://www.instagram.com/mhmdrojil/","https://x.com/mhmdrojil","https://www.threads.net/@mhmdrojil","https://www.facebook.com/mhmdrojil","https://www.tiktok.com/@mhmdrojil","https://www.youtube.com/@mhmdrojil"]}
+</script>
 </head>
 <body>
 <a class="skip" href="#kerja">Lompat ke bukti kerja</a>
@@ -31,7 +34,7 @@
     <span class="mark">mhmdrojil</span>
     <nav aria-label="Kontak dan tautan">
       <a href="https://github.com/mhmdrojil">GitHub&nbsp;↗</a>
-      <a href="mailto:me@mhmdrojil.com">Email</a>
+      <a href="mailto:dev@mhmdrojil.com">Email</a>
       <span class="status">tersedia untuk proyek</span>
     </nav>
   </div>
@@ -43,9 +46,9 @@
       <div>
         <p class="eyebrow">Gorontalo, ID — Full-stack systems</p>
         <h1 id="judul">Sistem operasional yang jalan di tempat staf kamu <em>sudah bekerja.</em></h1>
-        <p class="lede">Dashboard, bot Telegram, dan database untuk operasi multi-cabang.</p>
+        <p class="lede">Dashboard, bot Telegram, aplikasi Android, dan pipeline data — dari Cloudflare Workers sampai Kotlin.</p>
         <div class="cta">
-          <a class="btn" href="mailto:me@mhmdrojil.com?subject=Proyek%20baru">Kirim pesan</a>
+          <a class="btn" href="mailto:dev@mhmdrojil.com?subject=Proyek%20baru">Kirim pesan</a>
           <a class="ghost" href="https://permatatech.com">Lihat Permata Tech</a>
         </div>
       </div>
@@ -66,25 +69,25 @@
       </aside>
     </section>
 
-    <section id="kerja" aria-labelledby="kerja-h">
+    <section id="kerja" tabindex="-1" aria-labelledby="kerja-h">
       <p class="sec-label">01 — Bukti kerja</p>
-      <h2 id="kerja-h">Tiga sistem yang jalan</h2>
+      <h2 id="kerja-h">Tiga sistem yang dipakai harian</h2>
 
       <div class="rows">
         <div class="row">
           <span class="n">01</span>
-          <h3>Konterku</h3>
-          <p>Sistem rekap dan absen staf cabang untuk Permata Tech. Satu basis kode: web dashboard dan aplikasi Android (TWA). <a href="https://play.google.com/store/apps/details?id=com.permatatech.dashboard.twa">Play Store ↗</a></p>
+          <h3>Rekap &amp; absensi staf</h3>
+          <p>Konterku — sistem rekap harian dan absen staf cabang untuk Permata Tech. Satu basis kode: web dashboard dan aplikasi Android. <a href="https://play.google.com/store/apps/details?id=com.permatatech.dashboard.twa">Play Store ↗</a></p>
         </div>
         <div class="row">
           <span class="n">02</span>
-          <h3>Web portal</h3>
-          <p>Antarmuka web operasional dan agen: transaksi, saldo &amp; transfer, downline, komisi, cetak struk. Penyegaran UI dari portal lama webportalku.com. <a href="https://webportal.permatatech.com">webportal.permatatech.com ↗</a></p>
+          <h3>Portal operasional agen</h3>
+          <p>webportal.permatatech.com — penyegaran UI dari portal lama webportalku.com (IRS), dipakai internal Permata Tech dan agen di bawahnya. <a href="https://webportal.permatatech.com">webportal.permatatech.com ↗</a></p>
         </div>
         <div class="row">
           <span class="n">03</span>
-          <h3>Dashboard Top Agen</h3>
-          <p>Dasbor performa agen Bavovoa Gorontalo. <a href="https://permatatech.com/topagen">permatatech.com/topagen ↗</a></p>
+          <h3>Dasbor performa agen</h3>
+          <p>Top Agen — dasbor performa agen Bavovoa Gorontalo, portal internal Permata Tech. <a href="https://permatatech.com/topagen">permatatech.com/topagen ↗</a></p>
         </div>
       </div>
 
@@ -98,22 +101,49 @@
 
     <section aria-labelledby="karya-h">
       <p class="sec-label">02 — Yang kukerjakan</p>
-      <h2 id="karya-h">Dari bot sampai APK</h2>
+      <h2 id="karya-h">Dari Workers sampai Kotlin</h2>
       <div class="rows">
         <div class="row">
           <span class="n">01</span>
-          <h3>Backend &amp; bot Telegram</h3>
-          <p>Hono di Cloudflare Workers, webhook, cron, service bindings, log terpusat.</p>
+          <h3>Web</h3>
+          <p>Dashboard, portal, dan halaman publik — satu komponen dipakai ulang di web dan mobile.</p>
+          <p class="stack">Next.js · React · Vite · TypeScript · Tailwind · shadcn/Radix · TanStack Query · Zustand</p>
         </div>
         <div class="row">
           <span class="n">02</span>
-          <h3>Dashboard &amp; Android</h3>
-          <p>React + Vite + TypeScript, Tailwind, Capacitor. Satu kode, web dan APK.</p>
+          <h3>Edge &amp; API</h3>
+          <p>REST API, webhook, dan job terjadwal di edge. Tanpa server yang dirawat.</p>
+          <p class="stack">Cloudflare Workers · Hono · service bindings · cron · wrangler · jose · Zod</p>
         </div>
         <div class="row">
           <span class="n">03</span>
           <h3>Data &amp; auth</h3>
-          <p>Postgres lewat Supabase, RLS per cabang, migrasi yang bisa diulang.</p>
+          <p>Postgres dengan aturan akses per cabang; migrasi yang bisa diulang aman.</p>
+          <p class="stack">Supabase · RLS · migrasi SQL · Supabase Auth</p>
+        </div>
+        <div class="row">
+          <span class="n">04</span>
+          <h3>Android</h3>
+          <p>Konterku lewat Capacitor, signage masjid ditulis Kotlin untuk Android TV.</p>
+          <p class="stack">Capacitor · Kotlin · Android TV · ML Kit · Play Store · keystore</p>
+        </div>
+        <div class="row">
+          <span class="n">05</span>
+          <h3>Bot &amp; log</h3>
+          <p>Dua bot produksi, satu jalur log terpusat dari semua worker.</p>
+          <p class="stack">Telegram Bot API · webhook · tail consumer</p>
+        </div>
+        <div class="row">
+          <span class="n">06</span>
+          <h3>Uji &amp; alat</h3>
+          <p>Tes jalan sebelum deploy, termasuk alat bantu sendiri untuk membaca codebase.</p>
+          <p class="stack">Vitest · msw · fast-check · ESLint · Turbo · pnpm · indexer</p>
+        </div>
+        <div class="row">
+          <span class="n">07</span>
+          <h3>Riset &amp; hardware</h3>
+          <p>Sensor dan model fuzzy dari masa kuliah; sekarang dipakai untuk pipeline data.</p>
+          <p class="stack">Python · pandas · XGBoost · ESP32 · Arduino · Fuzzy Mamdani</p>
         </div>
       </div>
     </section>
@@ -144,8 +174,8 @@
       <p class="sec-label">04 — Kirim pesan</p>
       <h2 id="kontak-h">Punya operasi yang masih dikerjakan manual?</h2>
       <div class="mailrow">
-        <a class="mail" href="mailto:me@mhmdrojil.com?subject=Proyek%20baru">me@mhmdrojil.com</a>
-        <button class="copy" id="copy" type="button" data-mail="me@mhmdrojil.com" hidden><span id="copy-label" aria-live="polite">Salin</span></button>
+        <a class="mail" href="mailto:dev@mhmdrojil.com?subject=Proyek%20baru">dev@mhmdrojil.com</a>
+        <button class="copy" id="copy" type="button" data-mail="dev@mhmdrojil.com" hidden><span id="copy-label" aria-live="polite">Salin</span></button>
       </div>
       <p class="note">Ceritakan alurnya — absen, stok, jadwal, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
     </div>
@@ -153,9 +183,23 @@
 </main>
 
 <footer>
-  <div class="wrap foot">
-    <span>HTML + Tailwind · Cloudflare Pages</span>
-    <span>© 2026 mhmdrojil · <a href="https://github.com/mhmdrojil">GitHub</a></span>
+  <div class="wrap">
+    <nav class="social" aria-label="Media sosial">
+      <a href="https://github.com/mhmdrojil">GitHub&nbsp;↗</a>
+      <a href="https://www.linkedin.com/in/mhmdrojil">LinkedIn&nbsp;↗</a>
+      <a href="https://www.instagram.com/mhmdrojil/">Instagram&nbsp;↗</a>
+      <a href="https://x.com/mhmdrojil">X&nbsp;↗</a>
+      <a href="https://www.threads.net/@mhmdrojil">Threads&nbsp;↗</a>
+      <a href="https://www.facebook.com/mhmdrojil">Facebook&nbsp;↗</a>
+      <a href="https://www.tiktok.com/@mhmdrojil">TikTok&nbsp;↗</a>
+      <a href="https://www.youtube.com/@mhmdrojil">YouTube&nbsp;↗</a>
+      <a href="https://wa.me/62817581980">WhatsApp&nbsp;↗</a>
+      <span>Discord @mhmdrojil</span>
+    </nav>
+    <div class="foot">
+      <span>HTML + Tailwind · Cloudflare Pages</span>
+      <span>© 2026 mhmdrojil</span>
+    </div>
   </div>
 </footer>
 
