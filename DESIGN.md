@@ -61,15 +61,10 @@ Grid 12 kolom, margin 80px, maks 1280px.
 
 ## Bagian halaman
 
-**01 — Bukti kerja.** Permata Tech. Diagram arsitektur sebagai teks mono, bukan gambar:
-`rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Tiga paragraf pendek: apa yang dijalankan, siapa yang pakai, apa yang sulit.
+**01 — Bukti kerja.** Tiga entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
+`rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Diagram milik Konterku, bukan milik tiga entri.
 
-Screenshot Konterku **ada** dan dipakai di sini (`public/konterku.png`):
-- Asli, bukan mockup. Semua nominal uang, jumlah transaksi, dan nama pelanggan disamarkan; UI-nya tetap asli.
-- Tangkapan aplikasi Android, portrait 506×744 (bukan dashboard desktop 16:10).
-- Lebar tampil 19rem (`304px`), border 1px `--ink`, radius 4px, tanpa shadow, sejajar kanan kolom teks di ≥900px.
-- `<img>` biasa + `loading="lazy"` + `alt` deskriptif; bukan `background-image`.
-- Kalau file belum tersedia: pakai teks diagram saja, jangan placeholder abu-abu.
+Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingkup. Web portal = penyegaran UI dari portal lama `webportalku.com` (IRS), dipakai internal Permata Tech dan agen di bawahnya. Metode integrasi data tidak didokumentasikan.
 
 **02 — Yang kukerjakan.** Tiga baris bernomor, dipisah hairline, tanpa kartu dan tanpa ikon:
 `01 Backend & bot Telegram` — Hono di Workers, service bindings.
@@ -138,7 +133,7 @@ Belum ada hasil build, jadi belum ada bukti visual.
 
 1. Nama tampil: **`mhmdrojil`** (lowercase mono di wordmark; H1 tetap kalimat produk).
 2. Domain: **`mhmdrojil.com`**, email **`me@mhmdrojil.com`** via Cloudflare Email Routing.
-3. Screenshot Konterku: **ada**, dipakai di section 01 dengan aturan crop/alt di atas. File belum ditemukan di disk — kirim path-nya saat build.
+3. Screenshot: **tidak dipakai**. Section 01 murni teks + diagram; tangkapan layar Konterku dan portal web sudah dihapus dari repo.
 4. Angka ledger: **dipakai**, dikunci oleh stempel tanggal di header. Bukan data live.
 
 ## Build order

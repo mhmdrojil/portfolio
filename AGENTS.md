@@ -45,6 +45,8 @@ Node dipin lewat `.node-version` (`24`). Tidak perlu `NODE_VERSION` di dashboard
 - Body teks selalu `--ink` / `--ink-2`; aksen hanya untuk teks besar, caret, focus ring.
 - Konten harus jujur: angka ledger dikunci stempel tanggal di header kartu. Jangan mengarang metrik, testimoni, atau klaim performa.
 - **Jangan tampilkan uang atau transaksi**: nominal, saldo, harga, gaji, jumlah transaksi, dan nama pelanggan dilarang di teks, angka contoh, screenshot, maupun `alt`.
+- **Atribusi karya pihak lain**: sebut pemilik asli, lingkup kerja, dan siapa pemakainya. Contoh: web portal = penyegaran UI `webportalku.com` (IRS) untuk internal Permata Tech. Jangan mendokumentasikan metode akses data.
+- **Nama jangan tertukar**: Permata Tech = perusahaan, Konterku = sistem, Bavovoa = portal internal.
 - Semua teks asli (bukan gambar teks), `alt` deskriptif, hormati `prefers-reduced-motion`.
 
 ## Konvensi commit

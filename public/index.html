@@ -68,25 +68,25 @@
 
     <section id="kerja" aria-labelledby="kerja-h">
       <p class="sec-label">01 — Bukti kerja</p>
-      <h2 id="kerja-h">Permata Tech</h2>
-      <div class="case">
-        <div>
-          <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: absen, stok, jadwal, dan laporan. Bukan demo.</p>
-          <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>absen</em>, <em>stok</em>, <em>laporan</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat ringkasan.</p>
-          <p class="prose">Empat Worker Hono berbagi service bindings, satu Postgres jadi satu-satunya sumber kebenaran. Tidak ada server yang perlu dirawat.</p>
-        </div>
-        <figure class="shot shot--phone">
-          <img src="/konterku.png" width="506" height="744" loading="lazy"
-               alt="Aplikasi Konterku di Android: menu Absensi, Rekap, Warung, Gudang, Permintaan Stok, Hutang, dan Pelanggan">
-          <figcaption>Konterku · Android</figcaption>
-        </figure>
-      </div>
+      <h2 id="kerja-h">Tiga sistem yang jalan</h2>
 
-      <figure class="shot shot--wide">
-        <img src="/webportal.png" width="1587" height="645" loading="lazy"
-             alt="Web portal Bavovoa: navigasi Dashboard, Transaksi, Saldo dan Transfer, Downline, Komisi, Cetak Struk; kartu ringkasan dan pencarian transaksi (nilai disamarkan)">
-        <figcaption>Web portal Bavovoa — nominal dan data pelanggan disamarkan</figcaption>
-      </figure>
+      <div class="rows">
+        <div class="row">
+          <span class="n">01</span>
+          <h3>Konterku</h3>
+          <p>Sistem rekap dan absen staf cabang untuk Permata Tech. Satu basis kode: web dashboard dan aplikasi Android (TWA). <a href="https://play.google.com/store/apps/details?id=com.permatatech.dashboard.twa">Play Store ↗</a></p>
+        </div>
+        <div class="row">
+          <span class="n">02</span>
+          <h3>Web portal</h3>
+          <p>Antarmuka web operasional dan agen: transaksi, saldo &amp; transfer, downline, komisi, cetak struk. Penyegaran UI dari portal lama webportalku.com. <a href="https://webportal.permatatech.com">webportal.permatatech.com ↗</a></p>
+        </div>
+        <div class="row">
+          <span class="n">03</span>
+          <h3>Dashboard Top Agen</h3>
+          <p>Dasbor performa agen Bavovoa Gorontalo. <a href="https://permatatech.com/topagen">permatatech.com/topagen ↗</a></p>
+        </div>
+      </div>
 
       <pre class="diagram"><b>rekap-bot</b> · <b>absen-bot</b> · <b>backend-api</b> · <b>tail-worker</b>
     └─ service bindings ─┐
@@ -94,9 +94,6 @@
             Supabase — Postgres, 27 tabel, RLS
                         ▼
     dashboard Konterku (React) · Android (Capacitor)</pre>
-
-      <!-- Screenshot Konterku: data diri di layar memakai akun sendiri, tanpa nominal uang.
-           Ganti file: public/konterku.png (506x744). -->
     </section>
 
     <section aria-labelledby="karya-h">
