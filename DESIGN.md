@@ -61,10 +61,10 @@ Grid 12 kolom, margin 80px, maks 1280px.
 
 ## Bagian halaman
 
-**01 — Bukti kerja.** Tiga entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Judul entri = kapabilitas (`Rekap & absensi staf`, `Portal operasional agen`, `Dasbor performa agen`), nama sistem di deskripsi — halaman menjual kerja, bukan brand. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
-`rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Diagram milik Konterku, bukan milik tiga entri.
+**01 — Bukti kerja.** Empat entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Judul entri = kapabilitas (`Rekap & absensi staf`, `Portal operasional agen`, `Dasbor performa agen`, `Situs perusahaan`), nama sistem di deskripsi — halaman menjual kerja, bukan brand. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
+`rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Diagram milik Konterku, bukan milik empat entri.
 
-Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingkup. Web portal = penyegaran UI dari portal lama `webportalku.com` (IRS), dipakai internal Permata Tech dan agen di bawahnya. Metode integrasi data tidak didokumentasikan.
+Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingkup. Web portal = penyegaran UI dari portal lama `webportalku.com` (IRS), dipakai internal Permata Tech dan agen di bawahnya. Metode integrasi data tidak didokumentasikan. Situs perusahaan `permatatech.com` dibangun sendiri; ling­kupnya seluruh situs, dan gayanya tidak diklaim sama dengan portfolio ini.
 
 **02 — Yang kukerjakan.** Tujuh baris bernomor, dipisah hairline, tanpa kartu, tanpa ikon, tanpa logo. Tiap baris: satu kalimat manusia + ekor tech mono (`--ink-3`, 13px). Tujuannya menunjukkan lebar stack, bukan menonjolkan satu perusahaan:
 `01 Web` — Next.js, React, Vite, TypeScript, Tailwind, shadcn/Radix, TanStack Query, Zustand.
@@ -121,7 +121,7 @@ Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.nod
 
 **Email.** Cloudflare Email Routing (gratis): `dev@mhmdrojil.com` untuk komunikasi proyek, `me@mhmdrojil.com` untuk hal pribadi. Semua CTA `Kirim pesan` pakai `dev@`, bukan Gmail, supaya domainnya terlihat dipakai serius. `mailto:dev@mhmdrojil.com?subject=Proyek%20baru`.
 
-**Metadata.** `<title>mhmdrojil — sistem operasional multi-cabang</title>`, canonical `https://mhmdrojil.com/`, OG image statis 1200×630 dengan lockup yang sama (cream, ink, mono). Tanpa analytics pihak ketiga; kalau perlu, Cloudflare Web Analytics (tanpa cookie).
+**Metadata.** `<title>mhmdrojil — landing, bot, sistem otomatis</title>`, canonical `https://mhmdrojil.com/`, OG image statis 1200×630 dengan lockup yang sama (cream, ink, mono). Tanpa analytics pihak ketiga; kalau perlu, Cloudflare Web Analytics (tanpa cookie).
 
 > ponytail: satu halaman, nol framework. Pindah ke Astro saat halaman >3 atau butuh blog/MDX.
 
