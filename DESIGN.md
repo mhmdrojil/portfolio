@@ -119,7 +119,7 @@ Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.nod
 
 **Domain `mhmdrojil.com`.** Zona sudah di Cloudflare → Pages → Custom domains → `mhmdrojil.com` + `www` (redirect 301 dari `www` ke apex). Nameserver pakai Cloudflare, DNSSEC aktifkan setelah propagasi.
 
-**Email.** Cloudflare Email Routing (gratis): `mail@mhmdrojil.com` → forward ke inbox pribadi. Semua CTA `Kirim pesan` pakai alamat ini, bukan Gmail, supaya domainnya terlihat dipakai serius. `mailto:mail@mhmdrojil.com?subject=Proyek%20baru`.
+**Email.** Cloudflare Email Routing (gratis): `me@mhmdrojil.com` → forward ke inbox pribadi. Semua CTA `Kirim pesan` pakai alamat ini, bukan Gmail, supaya domainnya terlihat dipakai serius. `mailto:me@mhmdrojil.com?subject=Proyek%20baru`.
 
 **Metadata.** `<title>mhmdrojil — sistem operasional multi-cabang</title>`, canonical `https://mhmdrojil.com/`, OG image statis 1200×630 dengan lockup yang sama (cream, ink, mono). Tanpa analytics pihak ketiga; kalau perlu, Cloudflare Web Analytics (tanpa cookie).
 
@@ -137,7 +137,7 @@ Belum ada hasil build, jadi belum ada bukti visual.
 ## Keputusan
 
 1. Nama tampil: **`mhmdrojil`** (lowercase mono di wordmark; H1 tetap kalimat produk).
-2. Domain: **`mhmdrojil.com`**, email **`mail@mhmdrojil.com`** via Cloudflare Email Routing.
+2. Domain: **`mhmdrojil.com`**, email **`me@mhmdrojil.com`** via Cloudflare Email Routing.
 3. Screenshot Konterku: **ada**, dipakai di section 01 dengan aturan crop/alt di atas. File belum ditemukan di disk — kirim path-nya saat build.
 4. Angka ledger: **dipakai**, dikunci oleh stempel tanggal di header. Bukan data live.
 
