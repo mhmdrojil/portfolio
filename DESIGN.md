@@ -21,7 +21,7 @@ Authority: **Create**. Produk baru, tak ada sistem visual sebelumnya. Direction 
 | `--paper-card` | `#FBF7EF` | kartu ledger, blok chat |
 | `--ink` | `#1A1714` | teks utama, tombol solid |
 | `--ink-2` | `#57504A` | body sekunder |
-| `--ink-3` | `#8A8178` | label mono, caption |
+| `--ink-3` | `#6E665E` | label mono, caption (4.92:1 di paper) |
 | `--hairline` | `#D9CFC1` | garis 1px, dotted di baris ledger |
 | `--accent` | `#B33A22` | SATU aksen: frasa kunci, caret, dot status, focus ring |
 
@@ -40,7 +40,7 @@ Grid 12 kolom, margin 80px, maks 1280px.
 - **Top bar** — wordmark `mhmdrojil` mono 13px lowercase, tracking `0.02em`; kanan: `GitHub ↗` · `Email` · dot aksen + `tersedia untuk proyek`. H1 tidak memuat nama; nama hanya di wordmark dan title tag.
 - **Kiri, 7 kolom**
   - Eyebrow mono 12px: `GORONTALO, ID — FULL-STACK SYSTEMS`
-  - H1 Inter Tight 84px / 0.98 / -0.03em:
+  - H1 Inter Tight 64px / 0.98 / -0.03em (4 baris di 1440, 56px di 1024):
     `Sistem operasional yang jalan di tempat staf kamu sudah bekerja.`
     Frasa `sudah bekerja.` warna aksen.
   - Body 19px `--ink-2`: `Dashboard, bot Telegram, dan database untuk operasi multi-cabang.`

@@ -50,7 +50,7 @@
   --color-chat: #efe8db;
   --color-ink: #1a1714;
   --color-ink-2: #57504a;
-  --color-ink-3: #8a8178;
+  --color-ink-3: #6e665e;
   --color-line: #d9cfc1;
   --color-accent: #b33a22;
   --font-sans: "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -145,6 +145,10 @@ a {
   font-size: 0.75rem;
   color: var(--color-ink-2);
 }
+.bar nav a {
+  display: inline-block;
+  padding-block: 3px;
+}
 .bar nav a:hover {
   color: var(--color-ink);
 }
@@ -185,12 +189,21 @@ a {
   margin-bottom: 1.5rem;
 }
 h1 {
-  font-size: clamp(2.375rem, 6.2vw, 5.25rem);
+  font-size: clamp(2.375rem, 8.5vw, 2.5rem);
   line-height: 0.98;
   letter-spacing: -0.03em;
   font-weight: 600;
   text-wrap: balance;
-  max-width: 20ch;
+}
+@media (min-width: 1024px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+}
+@media (min-width: 1280px) {
+  h1 {
+    font-size: 4rem;
+  }
 }
 h1 em {
   font-style: normal;
@@ -304,8 +317,9 @@ h1 em {
 .caret {
   display: inline-block;
   width: 0.4rem;
-  height: 0.9rem;
-  margin-top: 0.5rem;
+  height: 0.85rem;
+  margin-left: 0.35rem;
+  vertical-align: -0.1rem;
   background: var(--color-accent);
   animation: blink 1s steps(2, start) infinite;
 }
@@ -350,6 +364,7 @@ h2 {
 }
 .diagram {
   margin-top: 2rem;
+  max-width: 46rem;
   padding: 1.5rem;
   border: 1px solid var(--color-line);
   border-radius: 4px;
@@ -476,7 +491,7 @@ h2 {
   letter-spacing: -0.02em;
   color: var(--color-paper);
   text-decoration: none;
-  border-bottom: 1px solid #5b534b;
+  border-bottom: 1px solid #6e665e;
   padding-bottom: 0.15rem;
 }
 .mail:hover {
@@ -487,7 +502,7 @@ h2 {
   font-size: 0.75rem;
   background: transparent;
   color: var(--color-paper);
-  border: 1px solid #5b534b;
+  border: 1px solid #6e665e;
   border-radius: 999px;
   padding: 0.5rem 0.9rem;
   cursor: pointer;
