@@ -55,9 +55,9 @@
           <div><dt>Repo publik</dt><dd>12</dd></div>
         </dl>
         <div class="chat">
-          <p class="cmd">&gt; rekap hari ini</p>
-          <p class="reply">3 cabang · 412 transaksi · saldo Rp 18.240.000</p>
-          <p class="ttl">dibalas bot dalam 1,2 detik</p>
+          <p class="cmd">&gt; absen</p>
+          <p class="reply">Tercatat. Ringkasan dikirim otomatis.</p>
+          <p class="ttl">tanpa buka aplikasi</p>
           <span class="caret" aria-hidden="true"></span>
         </div>
       </aside>
@@ -66,8 +66,8 @@
     <section id="kerja" aria-labelledby="kerja-h">
       <p class="sec-label">01 — Bukti kerja</p>
       <h2 id="kerja-h">Permata Tech</h2>
-      <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: transaksi, setoran, absen, gaji, dan stok. Bukan demo.</p>
-      <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>rekap</em>, <em>setor</em>, <em>absen</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat angka.</p>
+      <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: absen, stok, jadwal, dan laporan. Bukan demo.</p>
+      <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>absen</em>, <em>stok</em>, <em>laporan</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat ringkasan.</p>
       <p class="prose">Empat Worker Hono berbagi service bindings, satu Postgres jadi satu-satunya sumber kebenaran. Tidak ada server yang perlu dirawat.</p>
 
       <div class="diagram">
@@ -80,9 +80,10 @@
       </div>
 
       <!-- Screenshot Konterku: taruh file di public/konterku.png, lalu ganti komentar ini.
+           Wajib: samarkan/blur semua nominal uang, jumlah transaksi, dan nama pelanggan.
       <figure class="shot">
         <img src="/konterku.png" width="1440" height="900" loading="lazy"
-             alt="Dashboard Konterku: ringkasan transaksi dan saldo per cabang">
+             alt="Dashboard Konterku: ringkasan operasional per cabang">
         <figcaption>Dashboard Konterku — data disamarkan</figcaption>
       </figure>
       -->
@@ -137,7 +138,7 @@
         <a class="mail" href="mailto:mail@mhmdrojil.com?subject=Proyek%20baru">mail@mhmdrojil.com</a>
         <button class="copy" id="copy" type="button" data-mail="mail@mhmdrojil.com" hidden>Salin</button>
       </div>
-      <p class="note">Ceritakan alurnya — transaksi, absen, stok, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
+      <p class="note">Ceritakan alurnya — absen, stok, jadwal, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
     </section>
   </div>
 </main>

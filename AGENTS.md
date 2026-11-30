@@ -42,6 +42,7 @@ Cloudflare Pages, connect repo GitHub `mhmdrojil/portfolio`:
 - Radius: kartu `4px`, tombol `pill`. Tidak ada radius lain.
 - Body teks selalu `--ink` / `--ink-2`; aksen hanya untuk teks besar, caret, focus ring.
 - Konten harus jujur: angka ledger dikunci stempel tanggal di header kartu. Jangan mengarang metrik, testimoni, atau klaim performa.
+- **Jangan tampilkan uang atau transaksi**: nominal, saldo, harga, gaji, jumlah transaksi, dan nama pelanggan dilarang di teks, angka contoh, screenshot, maupun `alt`.
 - Semua teks asli (bukan gambar teks), `alt` deskriptif, hormati `prefers-reduced-motion`.
 
 ## Konvensi commit

@@ -5,7 +5,7 @@ Authority: **Create**. Produk baru, tak ada sistem visual sebelumnya. Direction 
 
 ## Kontrak arah
 
-**Thesis.** Portfolio ini buku kas, bukan poster personal branding. Yang dijual adalah software yang menjalankan operasi harian yang menyentuh uang: transaksi, saldo, absen, gaji. Jadi halamannya sendiri berperilaku seperti ledger/receipt — angka mono, garis rambut, entri bertanggal, satu cap tinta. Menghindari dua default AI: hero gradien ungu + mockup HP, dan "indie hacker" hitam-terminal.
+**Thesis.** Portfolio ini buku catatan operasional, bukan poster personal branding. Yang dijual adalah software yang menjalankan rutinitas harian: absen, stok, jadwal, laporan. Jadi halamannya sendiri berperilaku seperti ledger/receipt — angka mono, garis rambut, entri bertanggal, satu cap tinta. Menghindari dua default AI: hero gradien ungu + mockup HP, dan "indie hacker" hitam-terminal. **Nol nominal uang, nol jumlah transaksi, nol data pelanggan** — di teks, angka, screenshot, maupun alt.
 
 **Audiens.** Pemilik konter pulsa / usaha multi-cabang yang butuh sistem, dan orang teknis yang menilai cara kerja. Dua-duanya percaya pada bukti, bukan pada adjektiva.
 
@@ -50,9 +50,9 @@ Grid 12 kolom, margin 80px, maks 1280px.
   - 4 baris dotted: `Cloudflare Workers 4` · `Tabel Postgres 27` · `Commit 2.619` · `Repo publik 11`
   - Pembatas, lalu blok transkrip `#EFE8DB`:
     ```
-    > rekap hari ini                      (mono, aksen)
-    3 cabang · 412 transaksi · saldo Rp 18.240.000
-    dibalas bot dalam 1,2 detik           (mono 11px)
+    > absen                              (mono, aksen)
+    Tercatat. Ringkasan dikirim otomatis.
+    tanpa buka aplikasi                   (mono 11px)
     ```
   - Caret berkedip di dasar blok.
 - **Batas bawah** — hairline + label mono `01 — BUKTI KERJA`.
@@ -65,7 +65,7 @@ Grid 12 kolom, margin 80px, maks 1280px.
 `rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Tiga paragraf pendek: apa yang dijalankan, siapa yang pakai, apa yang sulit.
 
 Screenshot dashboard Konterku **ada** dan dipakai di sini:
-- Asli, bukan mockup. Data di dalam screenshot boleh blur/palsu kalau menyangkut pelanggan; UI-nya tidak.
+- Asli, bukan mockup. Semua nominal uang, jumlah transaksi, dan nama pelanggan disamarkan; UI-nya tetap asli.
 - Crop ke area dashboard kerja (bukan seluruh browser dengan tab bookmark).
 - Rasio 16:10, lebar maks 720px, border 1px `--ink`, radius 4px, tanpa shadow.
 - `<img>` biasa + `loading="lazy"` + `alt` deskriptif; bukan `background-image`.
