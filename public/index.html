@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mhmdrojil — sistem operasional multi-cabang</title>
+<meta name="description" content="Full-stack systems dari Gorontalo. Dashboard, bot Telegram, dan database untuk operasi multi-cabang — dibangun serverless di Cloudflare.">
+<link rel="canonical" href="https://mhmdrojil.com/">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#f4efe6">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mhmdrojil.com/">
+<meta property="og:title" content="mhmdrojil — sistem operasional multi-cabang">
+<meta property="og:description" content="Dashboard, bot Telegram, dan database untuk operasi multi-cabang.">
+<meta property="og:locale" content="id_ID">
+<!-- og:image menyusul: public/og.png 1200x630 -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%231a1714'/%3E%3Ctext x='16' y='23' font-family='ui-monospace,monospace' font-size='19' font-weight='600' fill='%23f4efe6' text-anchor='middle'%3Em%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="/fonts/it-latin-400-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/pm-latin-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#kerja">Lompat ke bukti kerja</a>
+
+<header class="bar">
+  <div class="wrap bar-inner">
+    <span class="mark">mhmdrojil</span>
+    <nav aria-label="Kontak dan tautan">
+      <a href="https://github.com/mhmdrojil">GitHub&nbsp;↗</a>
+      <a href="mailto:mail@mhmdrojil.com">Email</a>
+      <span class="status">tersedia untuk proyek</span>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" aria-labelledby="judul">
+      <div>
+        <p class="eyebrow">Gorontalo, ID — Full-stack systems</p>
+        <h1 id="judul">Sistem operasional yang jalan di tempat staf kamu <em>sudah bekerja.</em></h1>
+        <p class="lede">Dashboard, bot Telegram, dan database untuk operasi multi-cabang.</p>
+        <div class="cta">
+          <a class="btn" href="mailto:mail@mhmdrojil.com?subject=Proyek%20baru">Kirim pesan</a>
+          <a class="ghost" href="https://permatatech.com">Lihat Permata Tech</a>
+        </div>
+      </div>
+
+      <aside class="receipt" aria-label="Ringkasan pekerjaan">
+        <p class="receipt-head">Ledger — 30 Nov 2026</p>
+        <dl class="ledger">
+          <div><dt>Cloudflare Workers</dt><dd>4</dd></div>
+          <div><dt>Tabel Postgres</dt><dd>27</dd></div>
+          <div><dt>Commit</dt><dd>2.619</dd></div>
+          <div><dt>Repo publik</dt><dd>12</dd></div>
+        </dl>
+        <div class="chat">
+          <p class="cmd">&gt; rekap hari ini</p>
+          <p class="reply">3 cabang · 412 transaksi · saldo Rp 18.240.000</p>
+          <p class="ttl">dibalas bot dalam 1,2 detik</p>
+          <span class="caret" aria-hidden="true"></span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="kerja" aria-labelledby="kerja-h">
+      <p class="sec-label">01 — Bukti kerja</p>
+      <h2 id="kerja-h">Permata Tech</h2>
+      <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: transaksi, setoran, absen, gaji, dan stok. Bukan demo.</p>
+      <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>rekap</em>, <em>setor</em>, <em>absen</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat angka.</p>
+      <p class="prose">Empat Worker Hono berbagi service bindings, satu Postgres jadi satu-satunya sumber kebenaran. Tidak ada server yang perlu dirawat.</p>
+
+      <div class="diagram">
+<b>rekap-bot</b> · <b>absen-bot</b> · <b>backend-api</b> · <b>tail-worker</b><br>
+&nbsp;&nbsp;&nbsp;&nbsp;└─ service bindings ─┐<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Supabase — Postgres, 27 tabel, RLS<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dashboard Konterku <span>(React)</span> · Android <span>(Capacitor)</span>
+      </div>
+
+      <!-- Screenshot Konterku: taruh file di public/konterku.png, lalu ganti komentar ini.
+      <figure class="shot">
+        <img src="/konterku.png" width="1440" height="900" loading="lazy"
+             alt="Dashboard Konterku: ringkasan transaksi dan saldo per cabang">
+        <figcaption>Dashboard Konterku — data disamarkan</figcaption>
+      </figure>
+      -->
+    </section>
+
+    <section aria-labelledby="karya-h">
+      <p class="sec-label">02 — Yang kukerjakan</p>
+      <h2 id="karya-h">Dari bot sampai APK</h2>
+      <div class="rows">
+        <div class="row">
+          <span class="n">01</span>
+          <h3>Backend &amp; bot Telegram</h3>
+          <p>Hono di Cloudflare Workers, webhook, cron, service bindings, log terpusat.</p>
+        </div>
+        <div class="row">
+          <span class="n">02</span>
+          <h3>Dashboard &amp; Android</h3>
+          <p>React + Vite + TypeScript, Tailwind, Capacitor. Satu kode, web dan APK.</p>
+        </div>
+        <div class="row">
+          <span class="n">03</span>
+          <h3>Data &amp; auth</h3>
+          <p>Postgres lewat Supabase, RLS per cabang, migrasi yang bisa diulang.</p>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="jejak-h">
+      <p class="sec-label">03 — Jejak</p>
+      <h2 id="jejak-h">Sebagian yang bisa dilihat</h2>
+      <div class="repos">
+        <a class="repo" href="https://github.com/mhmdrojil/ironDetector">
+          <span class="repo-name">ironDetector</span>
+          <span class="repo-desc">deteksi besi untuk klasifikasi sampah, Fuzzy Mamdani</span>
+        </a>
+        <a class="repo" href="https://github.com/mhmdrojil/ESP32AutomaticDrying">
+          <span class="repo-name">ESP32AutomaticDrying</span>
+          <span class="repo-desc">pengering otomatis ESP32, Fuzzy Mamdani</span>
+        </a>
+        <a class="repo" href="https://github.com/mhmdrojil/fingerprintLock">
+          <span class="repo-name">fingerprintLock</span>
+          <span class="repo-desc">kunci pintu fingerprint lewat Bluetooth Android</span>
+        </a>
+      </div>
+      <a class="repo-all" href="https://github.com/mhmdrojil?tab=repositories">semua repo ↗</a>
+    </section>
+
+    <section class="contact" aria-labelledby="kontak-h">
+      <p class="sec-label">04 — Kirim pesan</p>
+      <h2 id="kontak-h">Punya operasi yang masih dikerjakan manual?</h2>
+      <div class="mailrow">
+        <a class="mail" href="mailto:mail@mhmdrojil.com?subject=Proyek%20baru">mail@mhmdrojil.com</a>
+        <button class="copy" id="copy" type="button" data-mail="mail@mhmdrojil.com" hidden>Salin</button>
+      </div>
+      <p class="note">Ceritakan alurnya — transaksi, absen, stok, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span>HTML + Tailwind · Cloudflare Pages</span>
+    <span>© 2026 mhmdrojil · <a href="https://github.com/mhmdrojil">GitHub</a></span>
+  </div>
+</footer>
+
+<script>
+  var b = document.getElementById("copy");
+  if (navigator.clipboard) {
+    b.hidden = false;
+    b.addEventListener("click", function () {
+      navigator.clipboard.writeText(b.dataset.mail).then(function () {
+        b.textContent = "Tersalin";
+        b.dataset.done = "1";
+        setTimeout(function () {
+          b.textContent = "Salin";
+          delete b.dataset.done;
+        }, 2000);
+      });
+    });
+  }
+</script>
+</body>
+</html>
