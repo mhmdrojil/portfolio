@@ -36,6 +36,7 @@ Node dipin lewat `.node-version` (`24`). Tidak perlu `NODE_VERSION` di dashboard
 - Jangan `pkill -f node` atau `kill -9` massal. Kalau perlu hentikan server preview, matikan PID spesifik yang kamu jalankan sendiri.
 - Jangan jalankan headless browser / screenshot berulang di mesin ini — berat dan pernah membuat sesi crash. Satu capture, satu inspect, lalu berhenti.
 - Jangan commit `node_modules/`, `public/style.css`, atau artefak build lain.
+- **Jangan `git push`.** Commit lokal saja; minta izin dulu sebelum push.
 - Jangan menambah dependency tanpa alasan yang bisa dijelaskan dalam satu baris.
 
 ## Aturan desain
