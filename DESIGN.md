@@ -43,11 +43,11 @@ Grid 12 kolom, margin 80px, maks 1280px.
   - H1 Inter Tight 64px / 0.98 / -0.03em (4 baris di 1440, 56px di 1024):
     `Sistem operasional yang jalan di tempat staf kamu sudah bekerja.`
     Frasa `sudah bekerja.` warna aksen.
-  - Body 19px `--ink-2`: `Dashboard, bot Telegram, dan database untuk operasi multi-cabang.`
+  - Body 19px `--ink-2`: `Dashboard, bot Telegram, aplikasi Android, dan pipeline data — dari Cloudflare Workers sampai Kotlin.`
   - CTA: pill ink `Kirim pesan` + link underline `Lihat Permata Tech`.
 - **Kanan, 5 kolom** — kartu receipt, border 1px ink, radius 4px, padding 28px:
   - Header mono 11px: `LEDGER — 30 NOV 2026` (tanggal ikut build). Tanggal ini yang membuat keempat angka jujur: angka boleh basi, stempelnya tidak. Refresh manual saat commit/repo berubah; tanpa JS, tanpa fetch.
-  - 4 baris dotted: `Cloudflare Workers 4` · `Tabel Postgres 27` · `Commit 2.619` · `Repo publik 11`
+  - 4 baris dotted: `Cloudflare Workers 4` · `Tabel Postgres 27` · `Commit 2.619` · `Repo publik 12`
   - Pembatas, lalu blok transkrip `#EFE8DB`:
     ```
     > absen                              (mono, aksen)
@@ -61,21 +61,26 @@ Grid 12 kolom, margin 80px, maks 1280px.
 
 ## Bagian halaman
 
-**01 — Bukti kerja.** Tiga entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
+**01 — Bukti kerja.** Tiga entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Judul entri = kapabilitas (`Rekap & absensi staf`, `Portal operasional agen`, `Dasbor performa agen`), nama sistem di deskripsi — halaman menjual kerja, bukan brand. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
 `rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Diagram milik Konterku, bukan milik tiga entri.
 
 Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingkup. Web portal = penyegaran UI dari portal lama `webportalku.com` (IRS), dipakai internal Permata Tech dan agen di bawahnya. Metode integrasi data tidak didokumentasikan.
 
-**02 — Yang kukerjakan.** Tiga baris bernomor, dipisah hairline, tanpa kartu dan tanpa ikon:
-`01 Backend & bot Telegram` — Hono di Workers, service bindings.
-`02 Dashboard & Android` — React + Vite, Capacitor.
-`03 Data & auth` — Postgres/Supabase, 27 tabel, RLS.
+**02 — Yang kukerjakan.** Tujuh baris bernomor, dipisah hairline, tanpa kartu, tanpa ikon, tanpa logo. Tiap baris: satu kalimat manusia + ekor tech mono (`--ink-3`, 13px). Tujuannya menunjukkan lebar stack, bukan menonjolkan satu perusahaan:
+`01 Web` — Next.js, React, Vite, TypeScript, Tailwind, shadcn/Radix, TanStack Query, Zustand.
+`02 Edge & API` — Workers, Hono, service bindings, cron, wrangler, jose, Zod.
+`03 Data & auth` — Supabase, RLS, migrasi SQL, Supabase Auth.
+`04 Android` — Capacitor, Kotlin (Android TV), ML Kit, Play Store, keystore.
+`05 Bot & log` — Telegram Bot API, webhook, tail consumer.
+`06 Uji & alat` — Vitest, msw, fast-check, ESLint, Turbo, pnpm, indexer sendiri.
+`07 Riset & hardware` — Python, pandas, XGBoost, ESP32, Arduino, Fuzzy Mamdani.
+Tidak ada skill bar, persentase, atau badge — angka tanpa bukti ditolak.
 
-**03 — Jejak.** Lima repo nyata + satu baris deskripsi. Link ke GitHub. Tanpa badge, tanpa grid kartu.
+**03 — Jejak.** Tiga repo pilihan + satu baris deskripsi, lalu link `semua repo`. Tanpa badge, tanpa grid kartu.
 
 **04 — Kirim pesan.** Blok inversi (ink ground, teks cream), alamat email besar mono, tombol salin. Satu CTA `Kirim pesan` (label sama).
 
-**Footer.** Mono 11px: `HTML + Tailwind · Cloudflare Pages` · tahun · `GitHub`. Tanpa ikon sosial.
+**Footer.** Baris sosial mono 11px — hanya yang terverifikasi hidup: `GitHub · LinkedIn · Instagram · X · Threads · Facebook · TikTok · YouTube · WhatsApp`, plus `Discord @mhmdrojil` sebagai teks (bukan link, tak ada URL). Lalu baris mono 11px: `HTML + Tailwind · Cloudflare Pages` · tahun. Tanpa ikon sosial, tanpa badge logo.
 
 ## States
 
@@ -114,7 +119,7 @@ Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.nod
 
 **Domain `mhmdrojil.com`.** Zona sudah di Cloudflare → Pages → Custom domains → `mhmdrojil.com` + `www` (redirect 301 dari `www` ke apex). Nameserver pakai Cloudflare, DNSSEC aktifkan setelah propagasi.
 
-**Email.** Cloudflare Email Routing (gratis): `me@mhmdrojil.com` → forward ke inbox pribadi. Semua CTA `Kirim pesan` pakai alamat ini, bukan Gmail, supaya domainnya terlihat dipakai serius. `mailto:me@mhmdrojil.com?subject=Proyek%20baru`.
+**Email.** Cloudflare Email Routing (gratis): `dev@mhmdrojil.com` untuk komunikasi proyek, `me@mhmdrojil.com` untuk hal pribadi. Semua CTA `Kirim pesan` pakai `dev@`, bukan Gmail, supaya domainnya terlihat dipakai serius. `mailto:dev@mhmdrojil.com?subject=Proyek%20baru`.
 
 **Metadata.** `<title>mhmdrojil — sistem operasional multi-cabang</title>`, canonical `https://mhmdrojil.com/`, OG image statis 1200×630 dengan lockup yang sama (cream, ink, mono). Tanpa analytics pihak ketiga; kalau perlu, Cloudflare Web Analytics (tanpa cookie).
 
@@ -135,6 +140,7 @@ Belum ada hasil build, jadi belum ada bukti visual.
 2. Domain: **`mhmdrojil.com`**, email **`me@mhmdrojil.com`** via Cloudflare Email Routing.
 3. Screenshot: **tidak dipakai**. Section 01 murni teks + diagram; tangkapan layar Konterku dan portal web sudah dihapus dari repo.
 4. Angka ledger: **dipakai**, dikunci oleh stempel tanggal di header. Bukan data live.
+5. Link sosial: sumber isian `profil.md` (gitignored, diisi pemilik). Halaman hanya menautkan yang terisi — tanpa ikon, teks mono di top bar dan footer.
 
 ## Build order
 
