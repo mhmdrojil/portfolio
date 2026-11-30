@@ -53,6 +53,8 @@
   --color-ink-3: #6e665e;
   --color-line: #d9cfc1;
   --color-accent: #b33a22;
+  --color-ink-inv: #a39a90;
+  --color-line-inv: #4a423c;
   --font-sans: "Inter Tight", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 }
@@ -195,14 +197,9 @@ h1 {
   font-weight: 600;
   text-wrap: balance;
 }
-@media (min-width: 1024px) {
+@media (min-width: 768px) {
   h1 {
-    font-size: 3.5rem;
-  }
-}
-@media (min-width: 1280px) {
-  h1 {
-    font-size: 4rem;
+    font-size: clamp(3rem, 5.5vw, 4rem);
   }
 }
 h1 em {
@@ -468,7 +465,7 @@ h2 {
   border-bottom: 0;
 }
 .contact .sec-label {
-  color: #a39a90;
+  color: var(--color-ink-inv);
 }
 .contact h2 {
   color: var(--color-paper);
@@ -487,7 +484,7 @@ h2 {
   letter-spacing: -0.02em;
   color: var(--color-paper);
   text-decoration: none;
-  border-bottom: 1px solid #6e665e;
+  border-bottom: 1px solid var(--color-ink-3);
   padding-bottom: 0.15rem;
 }
 .mail:hover {
@@ -498,7 +495,7 @@ h2 {
   font-size: 0.75rem;
   background: transparent;
   color: var(--color-paper);
-  border: 1px solid #6e665e;
+  border: 1px solid var(--color-ink-3);
   border-radius: 999px;
   padding: 0.5rem 0.9rem;
   cursor: pointer;
@@ -514,14 +511,14 @@ h2 {
 .contact .note {
   margin-top: 1.5rem;
   font-size: 0.875rem;
-  color: #a39a90;
+  color: var(--color-ink-inv);
   max-width: 46ch;
 }
 
 /* ---------- footer ---------- */
 footer {
   background: var(--color-ink);
-  color: #a39a90;
+  color: var(--color-ink-inv);
   padding-block: 1.75rem 2rem;
 }
 .social {
@@ -530,7 +527,7 @@ footer {
   gap: 0.5rem 1.25rem;
   padding-bottom: 1.25rem;
   margin-bottom: 1.25rem;
-  border-bottom: 1px solid #4a423c;
+  border-bottom: 1px solid var(--color-line-inv);
   font-family: var(--font-mono);
   font-size: 0.6875rem;
 }
