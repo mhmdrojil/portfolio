@@ -64,12 +64,12 @@ Grid 12 kolom, margin 80px, maks 1280px.
 **01 — Bukti kerja.** Permata Tech. Diagram arsitektur sebagai teks mono, bukan gambar:
 `rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Tiga paragraf pendek: apa yang dijalankan, siapa yang pakai, apa yang sulit.
 
-Screenshot dashboard Konterku **ada** dan dipakai di sini:
+Screenshot Konterku **ada** dan dipakai di sini (`public/konterku.png`):
 - Asli, bukan mockup. Semua nominal uang, jumlah transaksi, dan nama pelanggan disamarkan; UI-nya tetap asli.
-- Crop ke area dashboard kerja (bukan seluruh browser dengan tab bookmark).
-- Rasio 16:10, lebar maks 720px, border 1px `--ink`, radius 4px, tanpa shadow.
+- Tangkapan aplikasi Android, portrait 506×744 (bukan dashboard desktop 16:10).
+- Lebar tampil 19rem (`304px`), border 1px `--ink`, radius 4px, tanpa shadow, sejajar kanan kolom teks di ≥900px.
 - `<img>` biasa + `loading="lazy"` + `alt` deskriptif; bukan `background-image`.
-- Kalau file belum tersedia saat build: pakai teks diagram saja, jangan placeholder abu-abu.
+- Kalau file belum tersedia: pakai teks diagram saja, jangan placeholder abu-abu.
 
 **02 — Yang kukerjakan.** Tiga baris bernomor, dipisah hairline, tanpa kartu dan tanpa ikon:
 `01 Backend & bot Telegram` — Hono di Workers, service bindings.

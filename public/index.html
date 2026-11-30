@@ -69,27 +69,28 @@
     <section id="kerja" aria-labelledby="kerja-h">
       <p class="sec-label">01 — Bukti kerja</p>
       <h2 id="kerja-h">Permata Tech</h2>
-      <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: absen, stok, jadwal, dan laporan. Bukan demo.</p>
-      <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>absen</em>, <em>stok</em>, <em>laporan</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat ringkasan.</p>
-      <p class="prose">Empat Worker Hono berbagi service bindings, satu Postgres jadi satu-satunya sumber kebenaran. Tidak ada server yang perlu dirawat.</p>
-
-      <div class="diagram">
-<b>rekap-bot</b> · <b>absen-bot</b> · <b>backend-api</b> · <b>tail-worker</b><br>
-&nbsp;&nbsp;&nbsp;&nbsp;└─ service bindings ─┐<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Supabase — Postgres, 27 tabel, RLS<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;▼<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dashboard Konterku <span>(React)</span> · Android <span>(Capacitor)</span>
+      <div class="case">
+        <div>
+          <p class="prose">Sistem manajemen pulsa multi-cabang yang dipakai tiap hari: absen, stok, jadwal, dan laporan. Bukan demo.</p>
+          <p class="prose">Staf lapangan tidak membuka aplikasi. Mereka kirim perintah ke bot Telegram — <em>absen</em>, <em>stok</em>, <em>laporan</em> — dan bot yang menulis ke database. Dashboard hanya untuk pemilik yang ingin melihat ringkasan.</p>
+          <p class="prose">Empat Worker Hono berbagi service bindings, satu Postgres jadi satu-satunya sumber kebenaran. Tidak ada server yang perlu dirawat.</p>
+        </div>
+        <figure class="shot shot--phone">
+          <img src="/konterku.png" width="506" height="744" loading="lazy"
+               alt="Aplikasi Konterku di Android: menu Absensi, Rekap, Warung, Gudang, Permintaan Stok, Hutang, dan Pelanggan">
+          <figcaption>Konterku · Android</figcaption>
+        </figure>
       </div>
 
-      <!-- Screenshot Konterku: taruh file di public/konterku.png, lalu ganti komentar ini.
-           Wajib: samarkan/blur semua nominal uang, jumlah transaksi, dan nama pelanggan.
-      <figure class="shot">
-        <img src="/konterku.png" width="1440" height="900" loading="lazy"
-             alt="Dashboard Konterku: ringkasan operasional per cabang">
-        <figcaption>Dashboard Konterku — data disamarkan</figcaption>
-      </figure>
-      -->
+      <pre class="diagram"><b>rekap-bot</b> · <b>absen-bot</b> · <b>backend-api</b> · <b>tail-worker</b>
+    └─ service bindings ─┐
+                        ▼
+            Supabase — Postgres, 27 tabel, RLS
+                        ▼
+    dashboard Konterku (React) · Android (Capacitor)</pre>
+
+      <!-- Screenshot Konterku: data diri di layar memakai akun sendiri, tanpa nominal uang.
+           Ganti file: public/konterku.png (506x744). -->
     </section>
 
     <section aria-labelledby="karya-h">
@@ -133,8 +134,10 @@
       </div>
       <a class="repo-all" href="https://github.com/mhmdrojil?tab=repositories">semua repo ↗</a>
     </section>
+  </div>
 
-    <section class="contact" aria-labelledby="kontak-h">
+  <section class="contact" aria-labelledby="kontak-h">
+    <div class="wrap">
       <p class="sec-label">04 — Kirim pesan</p>
       <h2 id="kontak-h">Punya operasi yang masih dikerjakan manual?</h2>
       <div class="mailrow">
@@ -142,8 +145,8 @@
         <button class="copy" id="copy" type="button" data-mail="mail@mhmdrojil.com" hidden><span id="copy-label" aria-live="polite">Salin</span></button>
       </div>
       <p class="note">Ceritakan alurnya — absen, stok, jadwal, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 
 <footer>
