@@ -20,13 +20,15 @@ python3 -m http.server 8099 -d public   # preview di :8099
 
 ## Deploy
 
-Cloudflare Pages, connect repo GitHub `mhmdrojil/portfolio`:
+Cloudflare, connect repo GitHub `mhmdrojil/portfolio`. Dua jalur, pilih satu:
 
-- Build command: `npm run build`
-- Output directory: `public`
-- Node: dipin lewat `.node-version` (`24`) di root repo. Tidak perlu `NODE_VERSION` di dashboard.
+**Pages** — Build command `npm run build`, Output directory `public`, Deploy command **kosong**.
 
-`public/style.css` di-*gitignore* — selalu dibangun oleh Pages. Jangan commit hasil build.
+**Workers Static Assets** — Build command `npm run build`, Deploy command `npx wrangler deploy` (pakai `wrangler.jsonc`, assets `./public`).
+
+`public/style.css` di-*gitignore* — selalu dibangun saat deploy. Jangan commit hasil build.
+
+Node dipin lewat `.node-version` (`24`). Tidak perlu `NODE_VERSION` di dashboard.
 
 ## Aturan keras
 
