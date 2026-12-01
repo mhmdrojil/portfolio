@@ -1,0 +1,43 @@
+---
+import { getCollection } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+
+const posts = (await getCollection("catatan")).sort(
+  (a, b) => b.data.date.valueOf() - a.data.date.valueOf(),
+);
+const fmt = new Intl.DateTimeFormat("id-ID", { day: "2-digit", month: "short", year: "numeric" });
+---
+
+<Base
+  title="Catatan — mhmdrojil"
+  description="Catatan kerja: sistem operasional, alat kecil, dan hal yang kupelajari saat membangunnya."
+  path="/catatan/"
+>
+  <Header />
+
+  <main id="konten">
+    <div class="wrap">
+      <section aria-labelledby="catatan-h">
+        <p class="sec-label">Catatan</p>
+        <h2 id="catatan-h">Yang kupelajari sambil membangun</h2>
+
+        <div class="rows">
+          {posts.map((post, i) => (
+            <div class="row">
+              <span class="n">{String(i + 1).padStart(2, "0")}</span>
+              <h3><a href={`/catatan/${post.id}/`}>{post.data.title}</a></h3>
+              <p>
+                {post.data.description}
+                <span class="when">{fmt.format(post.data.date)}</span>
+              </p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <Footer />
+</Base>

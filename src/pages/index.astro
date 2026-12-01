@@ -1,0 +1,187 @@
+---
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Base
+  title="mhmdrojil — landing, bot, sistem otomatis"
+  description="Landing page, dashboard, bot Telegram, dan aplikasi Android untuk operasi multi-cabang — dibangun serverless di Cloudflare."
+  ogDescription="Dashboard, bot Telegram, dan database untuk operasi multi-cabang."
+>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify({"@context":"https://schema.org","@type":"Person","name":"mhmdrojil","url":"https://mhmdrojil.com/","image":"https://mhmdrojil.com/og.png","description":"Full-stack systems developer di Gorontalo. Dashboard, bot Telegram, aplikasi Android, dan pipeline data untuk operasi multi-cabang.","email":"dev@mhmdrojil.com","jobTitle":"Full-stack systems developer","knowsAbout":["Landing page","Cloudflare Workers","TypeScript","React","Supabase","PostgreSQL","Kotlin","Android","Telegram Bot API"],"sameAs":["https://github.com/mhmdrojil","https://www.linkedin.com/in/mhmdrojil","https://www.instagram.com/mhmdrojil/","https://x.com/mhmdrojil","https://www.threads.net/@mhmdrojil","https://www.facebook.com/mhmdrojil","https://www.tiktok.com/@mhmdrojil","https://www.youtube.com/@mhmdroji","https://wa.me/62817581980","https://t.me/mhmdrojil"]})} />
+
+  <Header />
+
+  <main id="konten">
+    <div class="wrap">
+      <section class="hero" aria-labelledby="judul">
+        <div>
+          <p class="eyebrow">Gorontalo, ID — Full-stack systems</p>
+          <h1 id="judul">Sistem operasional yang jalan di tempat staf kamu <em>sudah bekerja.</em></h1>
+          <p class="lede">Dashboard, bot Telegram, aplikasi Android, dan pipeline data — dari Cloudflare Workers sampai Kotlin.</p>
+          <div class="cta">
+            <a class="btn" href="mailto:dev@mhmdrojil.com?subject=Proyek%20baru">Kirim pesan</a>
+            <a class="ghost" href="https://permatatech.com">Lihat Permata Tech</a>
+          </div>
+        </div>
+
+        <aside class="receipt" aria-label="Ringkasan pekerjaan">
+          <p class="receipt-head">Ledger — 30 Nov 2026</p>
+          <dl class="ledger">
+            <div><dt>Cloudflare Workers</dt><dd>4</dd></div>
+            <div><dt>Tabel Postgres</dt><dd>27</dd></div>
+            <div><dt>Commit</dt><dd>2.619</dd></div>
+            <div><dt>Repo publik</dt><dd>12</dd></div>
+          </dl>
+          <div class="chat">
+            <p class="cmd">&gt; absen</p>
+            <p class="reply">Tercatat. Ringkasan dikirim otomatis.</p>
+            <p class="ttl">tanpa buka aplikasi<span class="caret" aria-hidden="true"></span></p>
+          </div>
+        </aside>
+      </section>
+
+      <section id="kerja" tabindex="-1" aria-labelledby="kerja-h">
+        <p class="sec-label">01 — Bukti kerja</p>
+        <h2 id="kerja-h">Sistem yang dipakai harian</h2>
+
+        <div class="rows">
+          <div class="row">
+            <span class="n">01</span>
+            <h3>Rekap &amp; absensi staf</h3>
+            <p>Konterku — sistem rekap harian dan absen staf cabang untuk Permata Tech. Satu basis kode: web dashboard dan aplikasi Android. <a href="https://play.google.com/store/apps/details?id=com.permatatech.dashboard.twa">Play Store ↗</a></p>
+          </div>
+          <div class="row">
+            <span class="n">02</span>
+            <h3>Portal operasional agen</h3>
+            <p>webportal.permatatech.com — penyegaran UI dari portal lama webportalku.com (IRS), dipakai internal Permata Tech dan agen di bawahnya. <a href="https://webportal.permatatech.com">webportal.permatatech.com ↗</a></p>
+          </div>
+          <div class="row">
+            <span class="n">03</span>
+            <h3>Dasbor performa agen</h3>
+            <p>Top Agen — dasbor performa agen Bavovoa Gorontalo, portal internal Permata Tech. <a href="https://permatatech.com/topagen">permatatech.com/topagen ↗</a></p>
+          </div>
+          <div class="row">
+            <span class="n">04</span>
+            <h3>Situs perusahaan</h3>
+            <p>permatatech.com — landing profil usaha Permata Tech: layanan, halaman agen, dan kontak. Seluruh situs kubangun. <a href="https://permatatech.com">permatatech.com ↗</a></p>
+          </div>
+        </div>
+
+        <pre class="diagram" tabindex="0" role="group" aria-label="Diagram arsitektur Konterku: empat worker menulis ke Supabase, dibaca dashboard web dan aplikasi Android"><b>rekap-bot</b> · <b>absen-bot</b> · <b>backend-api</b> · <b>tail-worker</b>
+    └─ service bindings ─┐
+                        ▼
+            Supabase — Postgres, 27 tabel, RLS
+                        ▼
+    dashboard Konterku (React) · Android (Capacitor)</pre>
+      </section>
+
+      <section aria-labelledby="karya-h">
+        <p class="sec-label">02 — Yang kukerjakan</p>
+        <h2 id="karya-h">Dari Workers sampai Kotlin</h2>
+        <div class="rows">
+          <div class="row">
+            <span class="n">01</span>
+            <h3>Web</h3>
+            <p>Dashboard, portal, dan halaman publik — satu komponen dipakai ulang di web dan mobile.</p>
+            <p class="stack">Next.js · React · Vite · TypeScript · Tailwind · shadcn/Radix · TanStack Query · Zustand</p>
+          </div>
+          <div class="row">
+            <span class="n">02</span>
+            <h3>Edge &amp; API</h3>
+            <p>REST API, webhook, dan job terjadwal di edge. Tanpa server yang dirawat.</p>
+            <p class="stack">Cloudflare Workers · Hono · service bindings · cron · wrangler · jose · Zod</p>
+          </div>
+          <div class="row">
+            <span class="n">03</span>
+            <h3>Data &amp; auth</h3>
+            <p>Postgres dengan aturan akses per cabang; migrasi yang bisa diulang aman.</p>
+            <p class="stack">Supabase · RLS · migrasi SQL · Supabase Auth</p>
+          </div>
+          <div class="row">
+            <span class="n">04</span>
+            <h3>Android</h3>
+            <p>Konterku lewat Capacitor, signage masjid ditulis Kotlin untuk Android TV.</p>
+            <p class="stack">Capacitor · Kotlin · Android TV · ML Kit · Play Store · keystore</p>
+          </div>
+          <div class="row">
+            <span class="n">05</span>
+            <h3>Bot &amp; log</h3>
+            <p>Dua bot produksi, satu jalur log terpusat dari semua worker.</p>
+            <p class="stack">Telegram Bot API · webhook · tail consumer</p>
+          </div>
+          <div class="row">
+            <span class="n">06</span>
+            <h3>Uji &amp; alat</h3>
+            <p>Tes jalan sebelum deploy, termasuk alat bantu sendiri untuk membaca codebase.</p>
+            <p class="stack">Vitest · msw · fast-check · ESLint · Turbo · pnpm · indexer</p>
+          </div>
+          <div class="row">
+            <span class="n">07</span>
+            <h3>Riset &amp; hardware</h3>
+            <p>Sensor dan model fuzzy dari masa kuliah; sekarang dipakai untuk pipeline data.</p>
+            <p class="stack">Python · pandas · XGBoost · ESP32 · Arduino · Fuzzy Mamdani</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="jejak-h">
+        <p class="sec-label">03 — Jejak</p>
+        <h2 id="jejak-h">Sebagian yang bisa dilihat</h2>
+        <div class="repos">
+          <a class="repo" href="https://github.com/mhmdrojil/ironDetector">
+            <span class="repo-name">ironDetector</span>
+            <span class="repo-desc">deteksi besi untuk klasifikasi sampah, Fuzzy Mamdani</span>
+          </a>
+          <a class="repo" href="https://github.com/mhmdrojil/ESP32AutomaticDrying">
+            <span class="repo-name">ESP32AutomaticDrying</span>
+            <span class="repo-desc">pengering otomatis ESP32, Fuzzy Mamdani</span>
+          </a>
+          <a class="repo" href="https://github.com/mhmdrojil/fingerprintLock">
+            <span class="repo-name">fingerprintLock</span>
+            <span class="repo-desc">kunci pintu fingerprint lewat Bluetooth Android</span>
+          </a>
+        </div>
+        <a class="repo-all" href="https://github.com/mhmdrojil?tab=repositories">semua repo ↗</a>
+      </section>
+    </div>
+
+    <section class="contact" aria-labelledby="kontak-h">
+      <div class="wrap">
+        <p class="sec-label">04 — Kirim pesan</p>
+        <h2 id="kontak-h">Punya operasi yang masih dikerjakan manual?</h2>
+        <div class="mailrow">
+          <a class="mail" href="mailto:dev@mhmdrojil.com?subject=Proyek%20baru">dev@mhmdrojil.com</a>
+          <button class="copy" id="copy" type="button" data-mail="dev@mhmdrojil.com" hidden><span id="copy-label" aria-live="polite">Salin</span></button>
+        </div>
+        <p class="note">Ceritakan alurnya — absen, stok, jadwal, laporan. Aku balas dengan pertanyaan yang perlu, bukan penawaran paket.</p>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+
+  <script is:inline>
+    var b = document.getElementById("copy");
+    var l = document.getElementById("copy-label");
+    if (navigator.clipboard) {
+      b.hidden = false;
+      b.addEventListener("click", function () {
+        navigator.clipboard.writeText(b.dataset.mail).then(function () {
+          l.textContent = "Tersalin";
+          b.dataset.done = "1";
+          setTimeout(function () {
+            l.textContent = "Salin";
+            delete b.dataset.done;
+          }, 2000);
+        }).catch(function () {
+          l.textContent = "Gagal — salin manual";
+          setTimeout(function () {
+            l.textContent = "Salin";
+          }, 3000);
+        });
+      });
+    }
+  </script>
+</Base>

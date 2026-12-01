@@ -80,7 +80,7 @@ Tidak ada skill bar, persentase, atau badge — angka tanpa bukti ditolak.
 
 **04 — Kirim pesan.** Blok inversi (ink ground, teks cream), alamat email besar mono, tombol salin. Satu CTA `Kirim pesan` (label sama).
 
-**Footer.** Baris sosial mono 11px — hanya yang terverifikasi hidup: `GitHub · LinkedIn · Instagram · X · Threads · Facebook · TikTok · YouTube · WhatsApp`, plus `Discord @mhmdrojil` sebagai teks (bukan link, tak ada URL). Lalu baris mono 11px: `HTML + Tailwind · Cloudflare Pages` · tahun. Tanpa ikon sosial, tanpa badge logo.
+**Footer.** Baris sosial mono 11px — hanya yang terverifikasi hidup: `GitHub · LinkedIn · Instagram · X · Threads · Facebook · TikTok · YouTube · WhatsApp`, plus `Discord @mhmdrojil` sebagai teks (bukan link, tak ada URL). Lalu baris mono 11px: `Astro + Tailwind · Cloudflare Pages` · tahun. Tanpa ikon sosial, tanpa badge logo.
 
 ## States
 
@@ -109,13 +109,24 @@ Kalau nanti butuh form kontak: Cloudflare Worker + Turnstile, di luar scope ini.
 
 ## Stack & deploy
 
-HTML + Tailwind v4 CLI. Output `public/`. Nol JS, nol framework.
+Astro 5 statis + Tailwind v4 lewat `@tailwindcss/vite`. Output `dist/`. Nol JS di klien kecuali tombol salin (`<script is:inline>`), nol integrasi UI, nol adapter.
 
 ```
-npx @tailwindcss/cli -i src/in.css -o public/style.css --minify
+src/pages/index.astro        beranda
+src/pages/catatan/index.astro
+src/pages/catatan/[...slug].astro
+src/content/catatan/*.md     content collection (glob loader)
+src/layouts/Base.astro       head, meta, JSON-LD slot
+src/components/              Header, Footer
+src/in.css                   token + komponen + prose
+public/                      fonts, favicon, og.png, _headers
 ```
 
-Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.node-version` = `24` (Pages build image: default 22.23.4, `NODE_VERSION` "Any version"). `public/_headers`: `/fonts/*` immutable, `/style.css` `max-age=3600`.
+Cloudflare Pages: build command `npm run build`, output `dist`. Node dipin lewat `.node-version` = `24` (Pages build image: default 22.23.4, `NODE_VERSION` "Any version"). `public/_headers`: `/fonts/*` dan `/_astro/*` immutable, `/style.css` sudah tidak ada — nama file CSS ber-hash.
+
+astro dipin ke v5 karena mesin lokal (i5-2520M, tanpa AVX2) gagal build astro 7 (`Illegal instruction` di rolldown).
+
+**Aturan halaman catatan.** Daftar memakai baris bernomor + hairline, tanggal mono 11px, tanpa kartu dan tanpa thumbnail. Halaman detail maksimal 42rem, `h1` sama seperti beranda, prose ditulis tangan di `src/in.css` (tanpa `@tailwindcss/typography`). Tanggal tampil di label atas (`Catatan — 02 Des 2026`). Tidak ada komentar, tidak ada hitungan pembaca, tidak ada estimasi waktu baca.
 
 **Domain `mhmdrojil.com`.** Zona sudah di Cloudflare → Pages → Custom domains → `mhmdrojil.com` + `www` (redirect 301 dari `www` ke apex). Nameserver pakai Cloudflare, DNSSEC aktifkan setelah propagasi.
 
@@ -123,7 +134,7 @@ Cloudflare Pages: build command di atas, output `public`. Node dipin lewat `.nod
 
 **Metadata.** `<title>mhmdrojil — landing, bot, sistem otomatis</title>`, canonical `https://mhmdrojil.com/`, OG image statis 1200×630 dengan lockup yang sama (cream, ink, mono). Tanpa analytics pihak ketiga; kalau perlu, Cloudflare Web Analytics (tanpa cookie).
 
-> ponytail: satu halaman, nol framework. Pindah ke Astro saat halaman >3 atau butuh blog/MDX.
+> ponytail: Astro 5 statis, empat halaman, nol JS framework. Tingkatkan ke SSR (adapter Cloudflare + D1) saat butuh data yang berubah tanpa rebuild — misalnya agregator berita.
 
 ## Verifikasi
 
@@ -144,9 +155,10 @@ Belum ada hasil build, jadi belum ada bukti visual.
 
 ## Build order
 
-1. `src/in.css` (token + Tailwind), `public/index.html`.
+1. `src/in.css` (token + komponen + prose), `src/layouts/Base.astro`, `src/pages/index.astro`.
 2. Self-host `Inter Tight` + `IBM Plex Mono` (woff2 subset, latin + latin-ext).
 3. Hero + kartu ledger + caret.
 4. Section 01–04 + footer.
-5. `_headers`, OG image, favicon (mono wordmark di cream).
-6. Deploy Pages, custom domain, capture 4 viewport, perbaiki selisih.
+5. Content collection `catatan` + halaman daftar/detail + `404.astro`.
+6. `_headers`, OG image, favicon (mono wordmark di cream).
+7. Deploy Pages, custom domain, capture 4 viewport, perbaiki selisih.

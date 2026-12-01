@@ -1,5 +1,6 @@
 node_modules/
-public/style.css
+dist/
+.astro/
 .wrangler/
 .DS_Store
 profil.md

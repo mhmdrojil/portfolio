@@ -1,0 +1,35 @@
+---
+import { getCollection, render } from "astro:content";
+import Base from "../../layouts/Base.astro";
+import Header from "../../components/Header.astro";
+import Footer from "../../components/Footer.astro";
+
+export async function getStaticPaths() {
+  const posts = await getCollection("catatan");
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const fmt = new Intl.DateTimeFormat("id-ID", { day: "2-digit", month: "short", year: "numeric" });
+---
+
+<Base
+  title={`${post.data.title} — mhmdrojil`}
+  description={post.data.description}
+  path={`/catatan/${post.id}/`}
+>
+  <Header />
+
+  <main id="konten">
+    <div class="wrap">
+      <article class="post">
+        <p class="sec-label"><a href="/catatan/">Catatan</a> — {fmt.format(post.data.date)}</p>
+        <h1>{post.data.title}</h1>
+        <div class="prose"><Content /></div>
+      </article>
+    </div>
+  </main>
+
+  <Footer />
+</Base>
