@@ -401,6 +401,7 @@ h2 {
   font-size: 0.6875rem;
   color: var(--color-ink-3);
 }
+.row h2,
 .row h3 {
   font-size: 1.0625rem;
   font-weight: 600;
@@ -549,10 +550,12 @@ footer {
 
 /* ---------- catatan ---------- */
 a.mark,
+.row h2 a,
 .row h3 a {
   text-decoration: none;
 }
 a.mark:hover,
+.row h2 a:hover,
 .row h3 a:hover {
   color: var(--color-accent);
 }

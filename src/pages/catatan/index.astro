@@ -21,13 +21,13 @@ const fmt = new Intl.DateTimeFormat("id-ID", { day: "2-digit", month: "short", y
     <div class="wrap">
       <section aria-labelledby="catatan-h">
         <p class="sec-label">Catatan</p>
-        <h2 id="catatan-h">Yang kupelajari sambil membangun</h2>
+        <h1 id="catatan-h">Yang kupelajari sambil membangun</h1>
 
         <div class="rows">
           {posts.map((post, i) => (
             <div class="row">
               <span class="n">{String(i + 1).padStart(2, "0")}</span>
-              <h3><a href={`/catatan/${post.id}/`}>{post.data.title}</a></h3>
+              <h2><a href={`/catatan/${post.id}/`}>{post.data.title}</a></h2>
               <p>
                 {post.data.description}
                 <span class="when">{fmt.format(post.data.date)}</span>

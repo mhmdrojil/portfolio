@@ -1,5 +1,6 @@
 ---
 title: "Kenapa tombol salin di halaman ini tetap ditulis tanpa framework"
+seoTitle: "Tombol salin tanpa framework"
 description: "Satu blok dua puluh baris JavaScript, satu tombol, satu pesan. Yang lebih penting adalah apa yang tidak dijalankan saat halaman dibuka."
 date: 2026-12-02
 ---
