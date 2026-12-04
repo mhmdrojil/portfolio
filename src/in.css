@@ -191,15 +191,15 @@ a {
   margin-bottom: 1.5rem;
 }
 h1 {
-  font-size: clamp(2.375rem, 8.5vw, 2.5rem);
-  line-height: 0.98;
-  letter-spacing: -0.03em;
-  font-weight: 600;
+  font-size: clamp(2.5rem, 9vw, 3.125rem);
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  font-weight: 500;
   text-wrap: balance;
 }
 @media (min-width: 768px) {
   h1 {
-    font-size: clamp(3rem, 5.5vw, 4rem);
+    font-size: clamp(3.5rem, 5.6vw, 5rem);
   }
 }
 h1 em {
@@ -423,34 +423,91 @@ h2 {
   white-space: nowrap;
 }
 
-/* repo list */
-.repos {
+/* hairline work grid */
+.grid {
   margin-top: 2rem;
   display: grid;
-  gap: 0;
   border-top: 1px solid var(--color-line);
 }
-.repo {
+.cell {
   display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 0.15rem 1.5rem;
-  padding-block: 1rem;
+  flex-direction: column;
+  min-height: 19rem;
+  padding: 1.5rem;
   border-bottom: 1px solid var(--color-line);
   text-decoration: none;
+  transition: background 200ms ease-out;
 }
-.repo:hover .repo-name {
+.cell-n {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-3);
+}
+.cell-title {
+  margin: auto 0 0.5rem;
+  font-size: clamp(1.5rem, 2.4vw, 1.875rem);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  line-height: 1.05;
+  transition: color 200ms ease-out;
+}
+.cell-title.mono {
+  font-family: var(--font-mono);
+  font-size: clamp(1.125rem, 1.8vw, 1.5rem);
+  letter-spacing: -0.01em;
+  overflow-wrap: anywhere;
+}
+.cell-copy {
+  color: var(--color-ink-2);
+  font-size: 0.9375rem;
+  max-width: 38ch;
+}
+.cell-go {
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--color-ink-3);
+  overflow-wrap: anywhere;
+}
+.cell-go::after {
+  content: "\2197";
+  font-size: 0.9rem;
+  transition: transform 200ms ease-out;
+}
+.cell:hover,
+.cell:focus-visible {
+  background: var(--color-chat);
+}
+.cell:hover .cell-title,
+.cell:focus-visible .cell-title {
   color: var(--color-accent);
 }
-.repo-name {
-  font-family: var(--font-mono);
-  font-size: 0.875rem;
-  font-weight: 500;
+.cell:hover .cell-go::after,
+.cell:focus-visible .cell-go::after {
+  transform: translate(2px, -2px);
 }
-.repo-desc {
-  color: var(--color-ink-2);
-  font-size: 0.875rem;
+.cell:focus-visible {
+  outline-offset: -3px;
+}
+@media (min-width: 768px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .grid-2 .cell:nth-child(odd) {
+    border-right: 1px solid var(--color-line);
+  }
+  .grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .grid-3 .cell:not(:nth-child(3n)) {
+    border-right: 1px solid var(--color-line);
+  }
 }
 .repo-all {
   margin-top: 1.5rem;
@@ -470,7 +527,11 @@ h2 {
 }
 .contact h2 {
   color: var(--color-paper);
-  max-width: 24ch;
+  max-width: 20ch;
+  font-size: clamp(2.25rem, 5vw, 4.25rem);
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+  font-weight: 500;
 }
 .mailrow {
   margin-top: 2rem;

@@ -40,7 +40,7 @@ Grid 12 kolom, margin 80px, maks 1280px.
 - **Top bar** — wordmark `mhmdrojil` mono 13px lowercase, tracking `0.02em`; kanan: `GitHub ↗` · `Email` · dot aksen + `tersedia untuk proyek`. H1 tidak memuat nama; nama hanya di wordmark dan title tag.
 - **Kiri, 7 kolom**
   - Eyebrow mono 12px: `GORONTALO, ID — FULL-STACK SYSTEMS`
-  - H1 Inter Tight 64px / 0.98 / -0.03em (4 baris di 1440, 56px di 1024):
+  - H1 Inter Tight `clamp(56px, 5.6vw, 80px)` / 0.95 / `-0.045em` / weight 500 (4 baris di 1440, 57px di 1024):
     `Sistem operasional yang jalan di tempat staf kamu sudah bekerja.`
     Frasa `sudah bekerja.` warna aksen.
   - Body 19px `--ink-2`: `Dashboard, bot Telegram, aplikasi Android, dan pipeline data — dari Cloudflare Workers sampai Kotlin.`
@@ -55,18 +55,18 @@ Grid 12 kolom, margin 80px, maks 1280px.
     tanpa buka aplikasi                   (mono 11px)
     ```
   - Caret berkedip di dasar blok.
-- **Batas bawah** — hairline + label mono `01 — BUKTI KERJA`.
+- **Batas bawah** — hairline + label mono `01 / BUKTI KERJA`.
 
-**Signature interaction.** Caret `blink` CSS 1s. Itu saja. Nol JS. Count-up angka ditolak: gerak pada data yang sedang dibaca, dan tiap animasi tambahan harus membela dirinya. `prefers-reduced-motion` mematikan blink.
+**Signature interaction.** Caret `blink` CSS 1s, plus hover pada sel grid ber-hairline: latar `--paper`→`--color-chat`, judul jadi aksen, panah `↗` bergeser 2px, 200ms. Count-up angka ditolak: gerak pada data yang sedang dibaca, dan tiap animasi tambahan harus membela dirinya. `prefers-reduced-motion` mematikan blink dan transisi.
 
 ## Bagian halaman
 
-**01 — Bukti kerja.** Empat entri teks bernomor, dipisah hairline, tanpa tangkapan layar. Judul entri = kapabilitas (`Rekap & absensi staf`, `Portal operasional agen`, `Dasbor performa agen`, `Situs perusahaan`), nama sistem di deskripsi — halaman menjual kerja, bukan brand. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Deskripsi singkat tiap entri + satu link keluar. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
+**01 / Bukti kerja.** Empat sel dalam grid dua kolom ber-hairline (satu kolom di mobile), tanpa tangkapan layar. Judul sel = kapabilitas (`Rekap & absensi staf`, `Portal operasional agen`, `Dasbor performa agen`, `Situs perusahaan`), nama sistem di deskripsi — halaman menjual kerja, bukan brand. Seluruh sel adalah tautan; URL tujuan tampil mono di kaki sel. Hierarki nama: **Permata Tech** = perusahaan, **Konterku** = sistem, **Bavovoa** = portal internal. Diagram arsitektur sebagai teks mono di akhir section, bukan gambar:
 `rekap-bot · absen-bot · backend-api · tail-worker → Supabase (27 tabel) → dashboard`. Diagram milik Konterku, bukan milik empat entri.
 
 Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingkup. Web portal = penyegaran UI dari portal lama `webportalku.com` (IRS), dipakai internal Permata Tech dan agen di bawahnya. Metode integrasi data tidak didokumentasikan. Situs perusahaan `permatatech.com` dibangun sendiri; ling­kupnya seluruh situs, dan gayanya tidak diklaim sama dengan portfolio ini.
 
-**02 — Yang kukerjakan.** Tujuh baris bernomor, dipisah hairline, tanpa kartu, tanpa ikon, tanpa logo. Tiap baris: satu kalimat manusia + ekor tech mono (`--ink-3`, 13px). Tujuannya menunjukkan lebar stack, bukan menonjolkan satu perusahaan:
+**02 / Yang kukerjakan.** Tujuh baris bernomor, dipisah hairline, tanpa kartu, tanpa ikon, tanpa logo. Tiap baris: satu kalimat manusia + ekor tech mono (`--ink-3`, 13px). Tujuannya menunjukkan lebar stack, bukan menonjolkan satu perusahaan:
 `01 Web` — Next.js, React, Vite, TypeScript, Tailwind, shadcn/Radix, TanStack Query, Zustand.
 `02 Edge & API` — Workers, Hono, service bindings, cron, wrangler, jose, Zod.
 `03 Data & auth` — Supabase, RLS, migrasi SQL, Supabase Auth.
@@ -76,9 +76,9 @@ Atribusi: karya di atas produk pihak lain wajib menyebut pemilik asli dan lingku
 `07 Riset & hardware` — Python, pandas, XGBoost, ESP32, Arduino, Fuzzy Mamdani.
 Tidak ada skill bar, persentase, atau badge — angka tanpa bukti ditolak.
 
-**03 — Jejak.** Tiga repo pilihan + satu baris deskripsi, lalu link `semua repo`. Tanpa badge, tanpa grid kartu.
+**03 / Jejak.** Tiga repo pilihan dalam grid tiga kolom ber-hairline, hover sama seperti section 01 + satu baris deskripsi, lalu link `semua repo`. Tanpa badge, tanpa kartu bergambar.
 
-**04 — Kirim pesan.** Blok inversi (ink ground, teks cream), alamat email besar mono, tombol salin. Satu CTA `Kirim pesan` (label sama).
+**04 / Kirim pesan.** Blok inversi (ink ground, teks cream), `h2` `clamp(36px, 5vw, 68px)`, alamat email besar mono, tombol salin. Satu CTA `Kirim pesan` (label sama).
 
 **Footer.** Baris sosial mono 11px — hanya yang terverifikasi hidup: `GitHub · LinkedIn · Instagram · X · Threads · Facebook · TikTok · YouTube · WhatsApp`, plus `Discord @mhmdrojil` sebagai teks (bukan link, tak ada URL). Lalu baris mono 11px: `Astro + Tailwind · Cloudflare Pages` · tahun. Tanpa ikon sosial, tanpa badge logo.
 
@@ -95,8 +95,8 @@ Kalau nanti butuh form kontak: Cloudflare Worker + Turnstile, di luar scope ini.
 ## Responsif (struktural)
 
 - `≥1024`: dua kolom seperti di atas.
-- `768–1023`: H1 `clamp(48px, 7vw, 72px)`, kartu ledger turun ke bawah CTA, lebar penuh.
-- `<768`: margin 20px, H1 `clamp(36px, 9vw, 48px)`, kartu ledger di bawah CTA, baris ledger turun ke 24px, transkrip tetap mono dan boleh scroll horizontal.
+- `768–1023`: H1 `clamp(56px, 5.6vw, 80px)`, kartu ledger turun ke bawah CTA, lebar penuh.
+- `<768`: margin 20px, H1 `clamp(40px, 9vw, 50px)`, grid jadi satu kolom, kartu ledger di bawah CTA, baris ledger turun ke 24px, transkrip tetap mono dan boleh scroll horizontal.
 - Urutan mobile: wordmark → H1 → body → CTA → ledger → bukti kerja. Angka bisa lebih rendah di mobile; H1 dan CTA tidak.
 
 ## Aksesibilitas
