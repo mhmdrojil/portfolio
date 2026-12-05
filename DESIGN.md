@@ -46,8 +46,8 @@ Grid 12 kolom, margin 80px, maks 1280px.
   - Body 19px `--ink-2`: `Dashboard, bot Telegram, aplikasi Android, dan pipeline data — dari Cloudflare Workers sampai Kotlin.`
   - CTA: pill ink `Kirim pesan` + link underline `Lihat Permata Tech`.
 - **Kanan, 5 kolom** — kartu receipt, border 1px ink, radius 4px, padding 28px:
-  - Header mono 11px: `LEDGER — 30 NOV 2026` (tanggal ikut build). Tanggal ini yang membuat keempat angka jujur: angka boleh basi, stempelnya tidak. Refresh manual saat commit/repo berubah; tanpa JS, tanpa fetch.
-  - 4 baris dotted: `Cloudflare Workers 4` · `Tabel Postgres 27` · `Commit 2.619` · `Repo publik 12`
+  - Header mono 11px: `LEDGER — 5 DES 2026`. Tanggal = baris `_Updated_` dari blok STATS README, bukan tanggal build. Angka dan stempel sama-sama diambil saat build dari blok `<!-- STATS:START/END -->` di `mhmdrojil/mhmdrojil/README.md`; fetch gagal = fallback konstanta. Tanpa JS/`fetch` runtime.
+  - 4 baris dotted: `Repo publik 12` · `Total repo 16` · `Commit 2.394` · `Followers 2`
   - Pembatas, lalu blok transkrip `#EFE8DB`:
     ```
     > absen                              (mono, aksen)
