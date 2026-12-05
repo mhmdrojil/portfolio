@@ -2,5 +2,6 @@ node_modules/
 dist/
 .astro/
 .wrangler/
+.playwright-mcp/
 .DS_Store
 profil.md
