@@ -47,7 +47,7 @@ Grid 12 kolom, margin 80px, maks 1280px.
   - CTA: pill ink `Kirim pesan` + link underline `Lihat Permata Tech`.
 - **Kanan, 5 kolom** — kartu receipt, border 1px ink, radius 4px, padding 28px:
   - Header mono 11px: `LEDGER — 5 DES 2026`. Tanggal = baris `_Updated_` dari blok STATS README, bukan tanggal build. Angka dan stempel sama-sama diambil saat build dari blok `<!-- STATS:START/END -->` di `mhmdrojil/mhmdrojil/README.md`; fetch gagal = fallback konstanta. Tanpa JS/`fetch` runtime.
-  - 4 baris dotted: `Repo publik 12` · `Total repo 16` · `Commit 2.394` · `Followers 2`
+  - 4 baris dotted: `Repo publik 12` · `Total repo 16` · `Commit 2.394` · `Streak 3 hari` (streak dari `assets/stats-streak.svg` README)
   - Pembatas, lalu blok transkrip `#EFE8DB`:
     ```
     > absen                              (mono, aksen)

@@ -5,7 +5,8 @@ import Footer from "../components/Footer.astro";
 
 // Ledger diambil dari blok STATS README profil saat build. Fallback = angka terakhir.
 const README = "https://raw.githubusercontent.com/mhmdrojil/mhmdrojil/main/README.md";
-const FALLBACK = { repos: 16, publik: 12, commits: 2394, followers: 2, updated: "2026-12-05" };
+const STREAK = "https://raw.githubusercontent.com/mhmdrojil/mhmdrojil/main/assets/stats-streak.svg";
+const FALLBACK = { repos: 16, publik: 12, commits: 2394, streak: 3, updated: "2026-12-05" };
 let stats = FALLBACK;
 try {
   const res = await fetch(README);
@@ -19,10 +20,14 @@ try {
       repos: num("Repos") ?? FALLBACK.repos,
       publik: num("Public") ?? FALLBACK.publik,
       commits: num("Commits") ?? FALLBACK.commits,
-      followers: num("Followers") ?? FALLBACK.followers,
+      streak: FALLBACK.streak,
       updated: block.match(/_Updated (\d{4}-\d{2}-\d{2})/)?.[1] ?? FALLBACK.updated,
     };
   }
+} catch {}
+try {
+  const svg = await (await fetch(STREAK)).text();
+  stats.streak = Number(svg.match(/class="v"[^>]*>(\d+) days</)?.[1]) || stats.streak;
 } catch {}
 const fmt = (x: number) => x.toLocaleString("id-ID");
 const BULAN = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
@@ -58,7 +63,7 @@ const cap = `${td} ${BULAN[tm - 1]} ${ty}`;
             <div><dt>Repo publik</dt><dd>{fmt(stats.publik)}</dd></div>
             <div><dt>Total repo</dt><dd>{fmt(stats.repos)}</dd></div>
             <div><dt>Commit</dt><dd>{fmt(stats.commits)}</dd></div>
-            <div><dt>Followers</dt><dd>{fmt(stats.followers)}</dd></div>
+            <div><dt>Streak</dt><dd>{stats.streak} hari</dd></div>
           </dl>
           <div class="chat">
             <p class="cmd">&gt; absen</p>
